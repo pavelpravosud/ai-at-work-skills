@@ -1,14 +1,14 @@
 # AI at Work: starter skills
 
-One industry per episode. Each episode of **AI at Work** shows how a well-known company runs AI agents on a real workflow, and what it is worth. Here you get one free starter skill from every episode, ready to drop into Claude.
+One industry per episode. Each episode of **AI at Work** shows how a well-known company runs AI agents on a real workflow, and what it is worth. Here you get one free starter skill from every episode, ready to use with Claude.
 
 | Episode | Industry | Free starter skill | Full pack (Academy) |
 |---|---|---|---|
 | 01 | Fashion manufacturing | [fabric-buy-plan](ep01-fashion/fabric-buy-plan/SKILL.md): replace the flat "just in case" fabric buffer with one built from your own data | trend-forecast, fabric-inspect, fabric-buy-plan, store-allocation |
 
 ## How to use a skill
-1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`).
-2. In Claude, open Settings > Capabilities > Skills and upload the folder as a zip.
+1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`) and zip it.
+2. Add it to Claude as a skill (or paste the SKILL.md into a project's instructions).
 3. Ask Claude: "Plan the fabric order for this cut plan" and attach your data.
 
 Every skill does its sums in code, shows its working, and ends with a human sign-off step. Nothing is sent or ordered without a person approving it.
