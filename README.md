@@ -1,0 +1,23 @@
+# AI at Work: starter skills
+
+One industry per episode. Each episode of **AI at Work** shows how a well-known company runs AI agents on a real workflow, and what it is worth. Here you get one free starter skill from every episode, ready to drop into Claude.
+
+| Episode | Industry | Free starter skill | Full pack (Academy) |
+|---|---|---|---|
+| 01 | Fashion manufacturing | [fabric-buy-plan](ep01-fashion/fabric-buy-plan/SKILL.md): replace the flat "just in case" fabric buffer with one built from your own data | trend-forecast, fabric-inspect, fabric-buy-plan, store-allocation |
+
+## How to use a skill
+1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`).
+2. In Claude, open Settings > Capabilities > Skills and upload the folder as a zip.
+3. Ask Claude: "Plan the fabric order for this cut plan" and attach your data.
+
+Every skill does its sums in code, shows its working, and ends with a human sign-off step. Nothing is sent or ordered without a person approving it.
+
+## Get the full pack
+The full four-agent pack for every episode, plus step-by-step lessons on building agentic workflows like these, is inside **Stravenford Academy**. Start free with the 7-Day Challenge:
+https://www.skool.com/stravenford-academy-6569
+
+Watch the episodes: Instagram @pavel.pravosud and YouTube.
+
+## Licence
+© 2026 Pavel Pravosud. Free to use in your own work. Please do not resell or republish these skills as your own.
