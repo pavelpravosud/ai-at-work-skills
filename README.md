@@ -5,6 +5,7 @@ One industry per episode. Each episode of **AI at Work** shows how a well-known 
 | Episode | Industry | Free starter skill | Full pack (Academy) |
 |---|---|---|---|
 | 01 | Fashion manufacturing | [fabric-buy-plan](ep01-fashion/fabric-buy-plan/SKILL.md): replace the flat "just in case" fabric buffer with one built from your own data | trend-forecast, fabric-inspect, fabric-buy-plan, store-allocation |
+| 02 | Agriculture | [spot-spray-plan](ep02-agriculture/spot-spray-plan/SKILL.md): decide spot or broadcast spraying zone by zone and see the herbicide and money saved | field-scout, spot-spray-plan, sprayer-log-check, season-savings-report |
 
 ## How to use a skill
 1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`) and zip it.
