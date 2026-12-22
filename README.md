@@ -9,6 +9,7 @@ One industry per episode. Each episode of **AI at Work** shows how a well-known 
 | 03 | Data centres | [cooling-savings-report](ep03-data-centres/cooling-savings-report/SKILL.md): measure what a cooling change saved, with PUE before and after and the money | sensor-snapshot, energy-forecast, safety-gate, cooling-savings-report |
 | 04 | Logistics | [route-planner](ep04-logistics/route-planner/SKILL.md): reorder one vehicle's stops into a shorter route and see the miles saved against today's route | stop-loader, route-planner, route-rules-check, route-savings-report |
 | 05 | Heavy machinery | [wear-watch](ep05-heavy-machinery/wear-watch/SKILL.md): learn each machine's normal, catch early wear and estimate the days left before the alarm limit | machine-data-pull, wear-watch, risk-triage, planned-stop-plan |
+| 06 | Healthcare | [pathway-time-audit](ep06-healthcare/pathway-time-audit/SKILL.md): measure every minute of a stroke pathway (door to scan, door in to door out) and compare before and after | scan-queue-triage, stroke-alert-router, transfer-coordinator, pathway-time-audit |
 
 ## How to use a skill
 1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`) and zip it.
