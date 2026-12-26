@@ -13,6 +13,12 @@ One industry per episode. Each episode of **AI at Work** shows how a well-known 
 | 07 | Banking | [clause-extractor](ep07-banking/clause-extractor/SKILL.md): pull the key terms out of a loan agreement into a table, with the clause behind every value, and flag what a person must check | contract-intake, clause-extractor, policy-check, servicing-handoff |
 | 08 | Retail | [rebalance-planner](ep08-retail/rebalance-planner/SKILL.md): move stock from stores that hold too much to stores that will run short, with weeks of cover before and after | demand-forecast, overstock-watch, rebalance-planner, savings-report |
 
+## From The Signal (news reels)
+
+| # | Story | Free skill |
+|---|---|---|
+| 01 | Chatbots drop safe medical advice when patients push back (Science, 24 Dec 2026) | [second-answer-check](signal-01-pushback/second-answer-check/SKILL.md): the assistant tells you when its answer changes and why, plus a pushback test for any chatbot |
+
 ## How to use a skill
 1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`) and zip it.
 2. Add it to Claude as a skill (or paste the SKILL.md into a project's instructions).
