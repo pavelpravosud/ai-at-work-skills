@@ -13,6 +13,7 @@ One industry per episode. Each episode of **AI at Work** shows how a well-known 
 | 07 | Banking | [clause-extractor](ep07-banking/clause-extractor/SKILL.md): pull the key terms out of a loan agreement into a table, with the clause behind every value, and flag what a person must check | contract-intake, clause-extractor, policy-check, servicing-handoff |
 | 08 | Retail | [rebalance-planner](ep08-retail/rebalance-planner/SKILL.md): move stock from stores that hold too much to stores that will run short, with weeks of cover before and after | demand-forecast, overstock-watch, rebalance-planner, savings-report |
 | 09 | Food and drink | [weather-demand-forecast](ep09-food/weather-demand-forecast/SKILL.md): measure how your sales move with temperature and turn the weather forecast into volumes, with a backtest | weather-demand-forecast, freezer-sales-signals, heatwave-stock-mover, line-waste-tracker |
+| 10 | Electronics (chip yield) | [root-cause-reasoner](ep10-electronics/root-cause-reasoner/SKILL.md): turn defect data into ranked root-cause hypotheses, test each against the data, and get the one check that confirms the cause | defect-image-triage, wafer-map-linker, root-cause-reasoner, lot-hold-planner |
 
 ## From The Signal (news reels)
 
