@@ -20,6 +20,7 @@ One industry per episode. Each episode of **AI at Work** shows how a well-known 
 | # | Story | Free skill |
 |---|---|---|
 | 01 | Chatbots drop safe medical advice when patients push back (Science, 24 Dec 2026) | [second-answer-check](signal-01-pushback/second-answer-check/SKILL.md): the assistant tells you when its answer changes and why, plus a pushback test for any chatbot |
+| 02 | Vague prompts hold AI back (Senior SWE-bench, 21 Dec 2026): 3 of 4 AIs lost a cent splitting a $100 bill | [brief-first](signal-02-brief-first/SKILL.md): before building anything, the AI writes a 30-second brief of the rules you didn't say, builds to it and checks it, plus my 4-model test |
 
 ## How to use a skill
 1. Download the skill folder (for example `ep01-fashion/fabric-buy-plan`) and zip it.
